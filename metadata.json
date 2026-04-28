@@ -1,0 +1,6 @@
+{
+  "name": "Water Flow Simulation (R3F & Three.js)",
+  "description": "A simulation of water flow using moving arrows on a plane, compatible with both React Three Fiber and vanilla Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
